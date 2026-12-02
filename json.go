@@ -1,3 +1,4 @@
+// this file contains helper functions for sending JSON responses and errors, so that we don't have to repeat that code everywhere
 package main
 
 import (

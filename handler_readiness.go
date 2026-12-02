@@ -1,3 +1,4 @@
+// this is just a simple "is the server aive?" endpoint
 package main
 
 import "net/http"

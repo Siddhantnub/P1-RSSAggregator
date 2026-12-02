@@ -1,3 +1,4 @@
+// is a test endpoint, that returns an error , so we can check the error handling mechanism
 package main
 
 import "net/http"
